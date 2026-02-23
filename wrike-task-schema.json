@@ -1,0 +1,31 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["assignee", "task_title", "task_description"],
+    "properties": {
+      "assignee": {
+        "type": "string",
+        "description": "Speaker name exactly as appears in transcript"
+      },
+      "task_title": {
+        "type": "string"
+      },
+      "task_description": {
+        "type": "string"
+      },
+      "due_date": {
+        "type": ["string", "null"],
+        "format": "date-time",
+        "description": "ISO 8601 date-time or null"
+      },
+      "priority": {
+        "type": "string",
+        "enum": ["low", "medium", "high"]
+      },
+      "context_snippet": {
+        "type": "string"
+      }
+    }
+  }
+}
